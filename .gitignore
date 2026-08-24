@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Original Papers repo
+aeroblade/
+UniversalAttribution/
+
+# folders that will be generated and populated by the pipeline
+GenImage_split1/
+features_cache/
+results/
+
+trash/

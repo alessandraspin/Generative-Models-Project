@@ -29,7 +29,7 @@ graph TD
 Ensure you have Python 3.9+ and a virtual environment (Conda is recommended). Clone the repository and install the dependencies:
 
 ```bash
-git clone [https://github.com/your-username/Generative-Models-Project.git](https://github.com/your-username/Generative-Models-Project.git)
+git clone https://github.com/alessandraspin/Generative-Models-Project.git
 cd Generative-Models-Project
 pip install -r requirements.txt
 ```
@@ -37,7 +37,7 @@ pip install -r requirements.txt
 ## 🚀 Usage
 
 The dataset used is a sub-sample of *GenImage* and is downloaded **automatically** in streaming mode by the code.
-The `dataset/` and `features_cache/` folders in the root directory act as placeholders and will be populated automatically when running the script.
+The `GenImage_split1/` and `features_cache/` folders in the root directory act as placeholders and will be populated automatically when running the script.
 
 To start extraction, training, and evaluation:
 

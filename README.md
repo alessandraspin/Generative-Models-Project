@@ -6,7 +6,7 @@ The system extracts two types of features:
 1. **Semantic Features:** Via the `CLIP` image encoder (ViT-L/14).
 2. **Reconstruction Artifacts:** Via a pool of pre-trained Autoencoders, measuring perceptual distance (`LPIPS`) and pixel-level error (`MSE`).
 
-## 📊 Pipeline Overview
+## Pipeline Overview
 
 ```mermaid
 graph TD
@@ -24,7 +24,7 @@ graph TD
     G -->|No| I[Reject as UNKNOWN]
 ```
 
-## ⚙️ Setup and Installation
+## Setup and Installation
 
 Ensure you have Python 3.9+ and a virtual environment (Conda is recommended). Clone the repository and install the dependencies:
 
@@ -34,7 +34,7 @@ cd Generative-Models-Project
 pip install -r requirements.txt
 ```
 
-## 🚀 Usage
+## Usage
 
 The dataset used is a sub-sample of *GenImage* and is downloaded **automatically** in streaming mode by the code.
 The `GenImage_split1/` and `features_cache/` folders in the root directory act as placeholders and will be populated automatically when running the script.
